@@ -7,10 +7,7 @@ const nextConfig = {
     'secure.gravatar.com',
     'www.jobrapide.org',]
   },
-  experimental: {
-    appDir: true,
-    serverComponentsExternalPackages: ['@tremor/react']
-  }
+  serverExternalPackages: ['@tremor/react']
 };
 
 module.exports = nextConfig;
